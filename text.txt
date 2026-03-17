@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RTPM DSHS - Dumaguete City Science High School</title>
+    <style>
+        :root {
+            --dusci-pink: #e91e63;
+            --soft-pink: #fce4ec;
+            --dark-pink: #880e4f;
+            --white: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: var(--soft-pink);
+            color: #333;
+            line-height: 1.6;
+        }
+
+        nav {
+            background-color: var(--dusci-pink);
+            padding: 15px;
+            color: white;
+            text-align: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 10px;
+            font-weight: bold;
+        }
+
+        header {
+            background-color: var(--dark-pink);
+            background-image: linear-gradient(rgba(233, 30, 99, 0.8), rgba(136, 14, 79, 0.8));
+            height: 300px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+        }
+
+        section {
+            margin-bottom: 30px;
+            padding: 10px;
+        }
+
+        h2 {
+            color: var(--dark-pink);
+            margin-bottom: 10px;
+            border-bottom: 2px solid var(--dusci-pink);
+            display: inline-block;
+        }
+
+        .why-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .why-card {
+            background: var(--soft-pink);
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            width: 250px;
+            border: 1px solid var(--dusci-pink);
+        }
+
+        .category-name {
+            font-size: 1.2rem;
+            font-weight: bold;
+            color: var(--dark-pink);
+            display: block;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            text-decoration: underline;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid var(--dusci-pink);
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: var(--dusci-pink);
+            color: white;
+        }
+
+        .checker {
+            background-color: #fff0f5;
+            padding: 20px;
+            border: 2px solid var(--dusci-pink);
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        input {
+            padding: 8px;
+            width: 100px;
+            margin: 10px;
+        }
+
+        button {
+            background-color: var(--dusci-pink);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        .footer-box {
+            background-color: var(--dark-pink);
+            color: white;
+            padding: 20px;
+            margin-top: 30px;
+            border-radius: 10px;
+        }
+
+        .footer-box a {
+            color: #ff80ab;
+            word-break: break-all;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT</a>
+        <a href="#academics">STEM</a>
+        <a href="#why">WHY US</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+
+    <header id="home">
+        <h1>RAMON TEVES PASTOR MEMORIAL</h1>
+        <h3>Dumaguete City Science High School</h3>
+        <p>"Scientia et Vita"</p>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>School History</h2>
+            <p>RTPM-DSHS was founded in 1988. It was established to provide quality science education for the students of Dumaguete. The school sits on land donated by the heirs of Ramon Teves Pastor in Barangay Daro. Today, it is known as one of the best science schools in the region.</p>
+        </section>
+
+        <section id="academics">
+            <h2>Academic Standards</h2>
+            <p>Our school exclusively offers the <b>STEM Strand</b>. To stay in the school, students must meet these grade requirements:</p>
+            <table>
+                <tr>
+                    <th>Subject Type</th>
+                    <th>Grade Needed</th>
+                </tr>
+                <tr>
+                    <td>Major Subjects</td>
+                    <td>87%</td>
+                </tr>
+                <tr>
+                    <td>Minor Subjects</td>
+                    <td>85%</td>
+                </tr>
+            </table>
+
+            <div class="checker">
+                <h3>Grade Status Checker</h3>
+                <p>Enter your grade to see if you passed the standard:</p>
+                <input type="number" id="userGrade" placeholder="Grade">
+                <button onclick="checkMyGrade()">Check Result</button>
+                <p id="gradeResult" style="margin-top:10px; font-weight:bold;"></p>
+            </div>
+        </section>
+
+        <section id="why">
+            <h2>Why Choose RTPM-DSHS?</h2>
+            <div class="why-grid">
+                <div class="why-card">
+                    <span class="category-name">ACADEMICS</span>
+                    <p>We focus on high-level research and advanced science technology.</p>
+                </div>
+                <div class="why-card">
+                    <span class="category-name">DISCIPLINE</span>
+                    <p>Students are trained with a strong work ethic and critical thinking.</p>
+                </div>
+                <div class="why-card">
+                    <span class="category-name">CULTURE</span>
+                    <p>Experience the "Bleed Pink" spirit and life-long friendships.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact Information</h2>
+            <div class="footer-box">
+                <p><b>Address:</b> Saint Ignatius Street, Villa Amada, Barangay Daro, Dumaguete City</p>
+                <p><b>Learn More:</b> <a href="https://www.facebook.com/theduscianssg">https://www.facebook.com/theduscianssg</a></p>
+                <p><b>School Email:</b> 303169@deped.gov.ph</p>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function checkMyGrade() {
+            var input = document.getElementById('userGrade').value;
+            var text = document.getElementById('gradeResult');
+
+            if (input === "") {
+                text.innerHTML = "Please enter a grade.";
+                return;
+            }
+
+            var grade = parseFloat(input);
+
+            if (grade >= 87) {
+                text.innerHTML = "STATUS: PASSED (Major/Minor Standard)";
+                text.style.color = "green";
+            } else if (grade >= 85) {
+                text.innerHTML = "STATUS: PASSED (Minor Standard Only)";
+                text.style.color = "blue";
+            } else {
+                text.innerHTML = "STATUS: BELOW CUTOFF";
+                text.style.color = "red";
+            }
+        }
+    </script>
+</body>
+</html>
+
